@@ -69,6 +69,4 @@ Set `DEVDOCS_INTEGRATION=1` to include the real MiniLM and ChromaDB test. It bui
 
 ## Authors
 
-Mehmet Furkan Turan · Mustafa Murat Hazneci · Fatih Aygün
-
-Çankaya University, CENG 517 — Cognitive Aspects of Natural Language Processing, Fall 2025–2026.
+Çankaya University, CENG 517 — Cognitive Aspects of Natural Language Processing
